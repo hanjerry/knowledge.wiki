@@ -1,6 +1,6 @@
 ## 问题
-   在finalize中释放资源会有什么坑?
-   除了try-resource-finally的方式, 还有什么方式也能达到释放资源的目的?
+	在finalize中释放资源会有什么坑?
+	除了try-resource-finally的方式, 还有什么方式也能达到释放资源的目的?
 ## 解答
 	finalize()方法的缺点
 	1 性能差. 
